@@ -1,8 +1,8 @@
 # Apakah semua air sama?
 
 [![make.fun · u-coral-stork-91-apakah-semua-air-sama-09b3382a](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
-[![rank](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/sanushi69/u-coral-stork-91-apakah-semua-air-sama-09b3382a/rank.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
-[![reward](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/sanushi69/u-coral-stork-91-apakah-semua-air-sama-09b3382a/reward.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
+[![rank](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/sanushi69/u-coral-stork-91-apakah-semua-air-sama-09b3382a-2/rank.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
+[![reward](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/sanushi69/u-coral-stork-91-apakah-semua-air-sama-09b3382a-2/reward.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
 
 Entry for the [make.fun bounty "Apakah semua air sama?"](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a): one line, in Indonesian, answering whether all water is the same — and why. This is entry 2, a total reset after entry 1 landed at the bottom of round 1.
 
